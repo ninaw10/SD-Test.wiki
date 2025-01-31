@@ -13,3 +13,9 @@ Here is my text.
 Welcome to the SD-Test wiki!
 
 [ninaawernick@gmail.com](mailto:ninaawernick@gmail.com)
+
+#Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My Second Title](#Heading-2)
+
+
