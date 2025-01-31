@@ -11,3 +11,5 @@ Here is my text.
 ### Heading 3
 
 Welcome to the SD-Test wiki!
+
+[ninaawernick@gmail.com](mailto:ninaawernick@gmail.com)
